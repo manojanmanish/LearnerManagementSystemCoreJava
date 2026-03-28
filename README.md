@@ -4,7 +4,7 @@ A console-based Student, Course, and Enrollment Management System built with **c
 
 ## 📚 Learning Objectives
 
-This project demonstrates:
+This project demonstrates the following:
 - **OOP Principles**: Inheritance, abstraction, polymorphism
 - **Collections**: ArrayList for data storage
 - **Design Patterns**: Service layer, repository pattern
